@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    
+    <style>
+      .body{
+        text-align: center;
+        background-image: url('https://images.pexels.com/photos/15210605/pexels-photo-15210605.jpeg');
+        background-position: center;
+        background-size: cover;
+      }
+      .h1{
+        color: rgb(222, 93, 47);
+        background-color: aliceblue;
+        text-align: center;
+      }
+      .h2{
+        /*color: orange;*/
+        background-color: rgba(240, 248, 255, 0.6); /* aliceblue with 70% opacity */
+        font-family: 'Courier New', Courier, monospace;
+      }
+      .content{
+        padding:10px 20px;
+      }
+      .SUBMIT{
+       background-color: rgb(255, 187, 0);
+       text-align: center;
+       border-radius: 2px;
+       padding:10px 20px;
+       cursor: pointer;
+       font-size: medium;
+       border: none;
+       transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+        border-color: aqua;
+          /* Fix to bottom-right */
+  position:static;
+  bottom: 20px;  /* distance from bottom */
+  right: 20px;   /* distance from right */
+  z-index: 1000; /* keep it above other content */
+}
+      
+      .flashcard {
+    width: 450px;
+    height: 250px;
+    perspective: 1000px; /* 3D effect */
+  }
+
+  .flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+  }
+
+  .flashcard:hover .flashcard-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flashcard-front, .flashcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 20px;
+    font-size: 16px;
+    overflow: auto;
+  }
+
+  .flashcard-front {
+   /* background-image: url('https://images.pexels.com/photos/1784578/pexels-photo-1784578.jpeg');*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /*background-color: orangered;*/
+    font-weight: bold;
+    font-size: 20px;
+  }
+
+  .flashcard-back {        
+   /* background-color: rgb(226, 193, 132);*/
+    transform: rotateY(180deg);
+    text-align: left;
+  }
+      .SUBMIT:hover{
+          background-color: yellowgreen;
+          text-align: left;
+          border-radius: 50px;
+          cursor:grab;
+          transform: rotateX(20deg);
+      }
+    </style>
+  </head>
+  <body class="body">
+     <h1 class="h1">FUN FACTS</h1>
+
+     <!--
+     <div class="flashcard">
+  <div class="flashcard-inner">
+    <div class="flashcard-front">
+      <h2 class="h2">Lion’s Mane Jellyfish</h2>
+    </div>
+    <div class="flashcard-back">
+      <p>The world’s largest jellyfish, sometimes orange in color, can have tentacles up to 120 feet long — longer than a blue whale!</p>
+      <p>They don’t have a brain, heart, or bones — yet they survive just fine with a simple nerve net.</p>
+      <p>Orange jellyfish often belong to species like the Pacific Sea Nettle or Lion’s Mane. Their color helps them blend into sunlit waters.</p>
+      <p>Some orange jellyfish can glow in the dark using bioluminescence. This helps scare predators or attract prey.</p>
+    </div>
+  </div>
+</div>
+
+     -->
+    <div class="flashcard">
+    <div class="flashcard-inner">
+    <div class="flashcard-front" 
+      style="background-image: url('https://images.pexels.com/photos/1784578/pexels-photo-1784578.jpeg')">
+      <h2 class="h2" style="color: orange;">Pacific sea nettle</h2>
+    </div>
+    <div class="flashcard-back" style="background-color: rgb(217, 176, 127); ">
+      <h2 class="content">
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+          The world’s largest jellyfish, sometimes orange in color, can have tentacles up to 120 feet long — longer than a blue whale!
+          don’t have a brain, heart, or bones — yet they survive just fine with a simple nerve net.
+          Orange jellyfish often belong to species like the Pacific Sea Nettle or Lion’s Mane. Their color helps them blend into sunlit waters.their bodies are 95% water and mostly transparent, pigments give some species their striking orange tint.
+          Jellyfish (including orange ones) have been around for over 500 million years — older than dinosaurs!
+        <p>Some orange jellyfish can glow in the dark using bioluminescence. This helps scare predators or attract prey.</p>
+        <p class="h2">orange jellyfish have stinging cells (nematocysts) that can give painful stings to humans.</p>
+        </h2>
+    </div>
+    </div>
+    </div><br><br><br>
+
+    <!-- Flashcard no. 2 -->
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1563126634/photo/lions-mane-jellyfish-underwater.jpg?b=1&s=612x612&w=0&k=20&c=GcICwwSOa-7Rfc4uBsvziMq-zewxvjTgpotYar2L0tQ='); "><h2 class="h2" style="color: rgb(26, 21, 13);">Lion’s Mane Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: rgb(141, 180, 141); "><h2 class="content" >The largest jellyfish in the world. Tentacles up to 120 ft long — longer than a blue whale!</h2></div>
+     </div></div><br><br><br>
+
+       <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/753266/pexels-photo-753266.jpeg');"><h2 class="h2">Moon Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: rgb(196, 196, 250);"><h2 class="content">Recognizable by four horseshoe-shaped organs. They glow softly in blue light.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/34056769/pexels-photo-34056769.jpeg');"><h2 class="h2">Cannonball Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: rgb(190, 190, 240);"><h2 class="content">Shaped like a cannonball, often eaten in Asia. Produces mucus that deters predators.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/13744003/pexels-photo-13744003.jpeg');"><h2 class="h2">Blue Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Bright blue bell with purple tentacles. Found in North Sea and Atlantic waters.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/607489868/photo/box-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=OK4zc3pMkrD5kC-E36TgKlMIxreo6P_PrTGb5M_vqQM=');"><h2 class="h2">Box Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">One of the deadliest jellyfish. Its sting can stop a human heart in minutes.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/17808485/pexels-photo-17808485.jpeg');"><h2 class="h2">Irukandji Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Tiny but deadly. Causes Irukandji syndrome with extreme pain and nausea.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1266804581/photo/upside-down-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=Ssxw_JMLTUkaFpFd08oNw5pKLMRiRRQyQfTNuWyE3wY=');"><h2 class="h2">Upside-down Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Rests upside down on the ocean floor, exposing tentacles upwards for photosynthesis.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1142492538/photo/crystal-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=fGtcYtLinAn87xFkQbQy2YZncPF_Eee3AqRI0O4wAfQ=');"><h2 class="h2">Crystal Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Transparent and almost invisible. Famous for green fluorescent protein (GFP) discovery.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/2187945363/photo/chrysaora-colorata-commonly-known-as-the-purple-striped-jelly-or-purple-striped-sea-nettle-is.jpg?b=1&s=612x612&w=0&k=20&c=Xxe1RIpQC_Vu7gVChwgpHKT8hjtByr3jbP_kVYhnVFw=');"><h2 class="h2">Purple-striped Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Beautiful jelly with purple stripes. Important predator of plankton and fish eggs.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1031148872/photo/black-sea-nettle.jpg?b=1&s=612x612&w=0&k=20&c=7GhgfNyIFwpfvvfLjAOewg31FWEo8k8bFXyBD8VxSWI=');"><h2 class="h2">Black Sea Nettle</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Huge jelly with a dark bell. Tentacles can reach 25 feet long.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/178453091/photo/ocean.jpg?b=1&s=612x612&w=0&k=20&c=8wVDBSP8tvqRCryUkI1pm_UYjPin5b_67M8Ni5_Yp6g=');"><h2 class="h2">Atolla Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Also called "crown jelly." Produces bioluminescent flashes to scare predators.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/2155503860/photo/tropical-jellyfish-phyllorhiza-punctata-white-spotted-jellyfish-underwater.jpg?b=1&s=612x612&w=0&k=20&c=SFbN2HFQOmc0a9CVT9qKSGaqJqbRdW3vf3ab5OPMzdw=');"><h2 class="h2">White-spotted Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Gentle giant. Feeds mostly on plankton and rarely stings humans.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/2209995114/photo/beautiful-wild-fish-swimming-in-the-blue-sea.jpg?b=1&s=612x612&w=0&k=20&c=atYFjuRf1ms6SqY7ib6pEzsWtjNeemxsfgDuT-p9kXU=');"><h2 class="h2">Nomura’s Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Massive jellyfish in Japan. Can weigh up to 450 pounds!</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1224844880/photo/the-sea-wasp-immortal-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=98WU7fgdXoqQqIXm4-5SYKijzagCrq6zkQ_v3glaEG0=');"><h2 class="h2">Immortal Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Can revert its cells back to a youthful state, avoiding death from aging.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1050371332/photo/mauve-stinger-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=7nyXmHdK4b-HKmwGl1fgFCxX03qJ9M3FpISQGqPOFIE=');"><h2 class="h2">Mauve Stinger</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Small jelly that glows in the dark. Its sting can irritate swimmers.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/1145636279/photo/japanese-flower-hat-jelly.jpg?b=1&s=612x612&w=0&k=20&c=qlglmNoc5GrbrFUilbarosjNF_h6SAJZUNd5rHki0sc=');"><h2 class="h2">Flower Hat Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Bright and colorful. Tentacles coil and uncoil like ribbons.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/27378840/pexels-photo-27378840.jpeg');"><h2 class="h2">Portuguese Man O’ War</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Not a true jellyfish, but a siphonophore. Its sting is extremely painful.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://media.istockphoto.com/id/607489868/photo/box-jellyfish.jpg?b=1&s=612x612&w=0&k=20&c=OK4zc3pMkrD5kC-E36TgKlMIxreo6P_PrTGb5M_vqQM=');"><h2 class="h2">Sea Wasp</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Type of box jellyfish found in Australia. Responsible for many hospitalizations.</h2></div>
+     </div></div><br><br><br>
+
+     <div class="flashcard"><div class="flashcard-inner">
+        <div class="flashcard-front" style="background-image: url('https://images.pexels.com/photos/19557685/pexels-photo-19557685.jpeg');"><h2 class="h2">Deep Red Jellyfish</h2></div>
+        <div class="flashcard-back" style="background-color: aliceblue;"><h2 class="content">Lives in the deep sea. Its red color makes it almost invisible in dark waters.</h2></div>
+     </div></div><br><br><br>
+
+       <div class="form-container" style="color: rgb(202, 238, 226);">
+        <!--the form to be submitted for getting or generating interesting flashcards according to the wish of user-->
+        <h2 class="h2">MAKE YOUR OWN FLASHCARDS</h2>
+        <form id="flashcardForm" action="/submit" method="post">
+          <label for="topic">Topic</label>
+          <input type="text" id="topic" name="topic" placeholder="Species name" required>
+          
+          <label for="difficulty">Difficulty Level</label>
+          <select id="difficulty" name="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+           <label for="count">Number of Flashcards</label>
+           <input type="number" id="count" name="count" min="1" max="50" placeholder="5" required>
+          <br> <label for="notes">Extra Notes</label>
+           <textarea id="notes" name="notes" rows="3" placeholder="Add your own notes"></textarea>
+
+        <br><button class="SUBMIT" onclick="return confirm('DO YOU REALLY WANT TO SUBMIT')">SUBMIT</button> 
+        <!--
+        The current issue
+
+            With alert(): form always submits, no way to cancel.
+            With confirm(): user can cancel, but the UX feels a bit clunky (browser popup).
+            Form also refreshes the page by default after submission.
+            
+            return confirm(...) → If user clicks Cancel, submission stops.
+            This is already better than alert.
+        -->
+        </form>
+        </div>
+      
+    <script>
+  document.getElementById("flashcardForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // stop page reload
+
+    if (!confirm("Do you really want to submit?")) {
+      return; // stop if user cancels
+    }
+
+    // get the submit button inside this form
+    const button = this.querySelector("button[type=submit], button.SUBMIT");
+    button.disabled = true;
+    button.innerText = "Submitting...";
+
+    // collect form data
+    const formData = new FormData(this);
+    const data = Object.fromEntries(formData.entries());
+
+    console.log("Form submitted:", data);
+
+    // send to backend
+    fetch("/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(result => {
+      alert("✅ Your request has been submitted!");
+      button.innerText = "Submitted"; // optional: change text after success
+    })
+    .catch(err => {
+      alert("❌ Something went wrong.");
+      console.error(err);
+      button.disabled = false; // allow retry
+      button.innerText = "Submit"; // reset
+    });
+  });
+
+  console.log("Page loaded!");
+</script>
+
+  </body>
+</html>
+
